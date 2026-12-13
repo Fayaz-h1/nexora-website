@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="NEXORA provides modern digital solutions, web development and creative services for growing businesses.">
+
+    <title>NEXORA | Digital Solutions</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<button id="back-to-top" aria-label="Back to top">
+    ↑
+</button>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#" class="logo">NEXORA<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Let's Talk</a>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <p class="hero-tag">DIGITAL SOLUTIONS FOR MODERN BUSINESS</p>
+
+                <h1>
+                    Build Your Digital
+                    <span>Future With Us.</span>
+                </h1>
+
+                <p class="hero-description">
+                    We help businesses grow with creative design,
+                    modern websites and smart digital solutions.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Explore Services</a>
+                    <a href="#about" class="btn btn-secondary">Discover More</a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about section-padding" id="about">
+            <div class="container">
+
+                <p class="section-tag">WHO WE ARE</p>
+
+                <h2>Turning Ideas Into Digital Experiences</h2>
+
+                <p>
+                    NEXORA is a creative digital solutions agency focused
+                    on helping businesses establish a strong online presence.
+                    We combine modern design, technology and creativity
+                    to build meaningful digital experiences.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- Services Section -->
+        <section class="services section-padding" id="services">
+            <div class="container">
+
+                <p class="section-tag">WHAT WE DO</p>
+
+                <h2>Our Services</h2>
+
+                <div class="service-grid">
+
+                    <article class="service-card">
+                        <h3>Web Development</h3>
+                        <p>Modern and responsive websites designed for your business.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <h3>UI/UX Design</h3>
+                        <p>Clean and user-friendly interfaces for better experiences.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <h3>Digital Solutions</h3>
+                        <p>Practical digital solutions to support business growth.</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Portfolio Section -->
+        <section class="portfolio section-padding" id="portfolio">
+            <div class="container">
+
+                <p class="section-tag">OUR WORK</p>
+
+                <h2>Featured Projects</h2>
+
+                <div class="portfolio-grid">
+
+                    <article class="portfolio-card">
+                        <h3>Business Website</h3>
+                        <p>A modern website concept for a growing business.</p>
+                    </article>
+
+                    <article class="portfolio-card">
+                        <h3>Creative Landing Page</h3>
+                        <p>A clean landing page focused on user experience.</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+<section class="contact section-padding" id="contact">
+
+    <div class="container">
+
+        <p class="section-tag">GET IN TOUCH</p>
+
+        <h2>Let's Build Something Great.</h2>
+
+        <p class="contact-description">
+            Have a project in mind? Tell us about it.
+            We'd love to hear from you.
+        </p>
+
+        <form class="contact-form" id="contact-form">
+
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input
+    type="text"
+    id="name"
+    name="name"
+    autocomplete="name"
+    placeholder="Enter your full name"
+    required
+>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+    type="email"
+    id="email"
+    name="email"
+    autocomplete="email"
+    placeholder="Enter your email"
+    required
+>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Project Subject</label>
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="What is your project about?"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Tell us about your project..."
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Send Inquiry
+            </button>
+
+            <p id="form-status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© <span id="current-year"></span> NEXORA. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
