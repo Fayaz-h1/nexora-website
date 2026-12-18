@@ -40,7 +40,7 @@ nexora-website/
 
 👨‍💻 Developer
 
-Fayaz Ur Rehman
+Fayaz Ur Rahman
 
 Frontend Web Developer | IT Professional
 
